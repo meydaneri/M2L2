@@ -19,7 +19,7 @@ async def on_ready():
     print(f"{bot.user} aktif!")
 
 @bot.command()
-async def proje(ctx):
+async def project(ctx):
     secim = random.choice(list(project.keys()))
     link = project[secim]
 
